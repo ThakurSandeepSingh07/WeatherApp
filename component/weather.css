@@ -1,0 +1,144 @@
+.weather {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #1e293b;
+  color: #f1f5f9;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+ font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.weather input {
+  width: 80%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  outline: none;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.weather input:focus {
+  border-color: #38bdf8;
+  background-color: #1e293b;
+}
+
+.weather button {
+  padding: 10px 24px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.weather button:hover {
+  background-color: #0ea5e9;
+  transform: scale(1.05);
+}
+
+.weather-data {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #0f172a;
+  border-radius: 12px;
+  animation: fadeIn 0.6s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.weather-data h2 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  color: #facc15;
+  transition: color 0.3s ease;
+}
+
+.weather-data p {
+  margin: 6px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  transition: opacity 0.3s ease;
+}
+
+.error {
+  margin-top: 20px;
+  background-color: #dc2626;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  animation: fadeIn 0.3s ease forwards;
+}
+/* ---------------- Responsive Styling ---------------- */
+
+/* RESPONSIVE FIX — only affects small screens */
+@media (max-width: 768px) {
+  .weather {
+    width: 95%;
+    padding: 30px 16px;
+    box-sizing: border-box;
+  }
+
+  .weather input,
+  .weather button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .weather input {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .weather button {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .weather-data h2 {
+    font-size: 22px;
+  }
+
+  .weather-data p {
+    font-size: 14.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .weather {
+    padding: 25px 12px;
+  }
+
+  .weather input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .weather button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .weather-data h2 {
+    font-size: 20px;
+  }
+
+  .weather-data p {
+    font-size: 13.5px;
+  }
+}
